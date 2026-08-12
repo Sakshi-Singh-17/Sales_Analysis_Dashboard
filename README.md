@@ -42,11 +42,6 @@ This project presents an interactive *Sales Analysis Dashboard* created using Mi
 
 ![Sales Analysis Dashboard](Dashboard.png)
 
-## 📂 Project Files
-
-- Sales_Analysis_Dashboard.xlsx – Contains the original dataset and interactive dashboard.
-- Dashboard.png – Dashboard preview.
-- README.md – Project documentation.
 
 ## 🚀 Conclusion
 
